@@ -1,5 +1,3 @@
-# Syntecxhub_Project-Voice-Assistant
-
 # AI-Powered Personal Voice Assistant
 
 ## Overview
