@@ -103,18 +103,6 @@ Open websites using voice commands:
 
 ---
 
-##  Project Structure
-
-Jarvis-AI-Voice-Assistant/
-
-├── index.html
-├── style.css
-├── script.js
-├── assets/
-│   ├── images/
-│   └── icons/
-└── README.md
-
 ---
 
 ##  Available Voice Commands
@@ -128,6 +116,15 @@ Jarvis-AI-Voice-Assistant/
 * Open Instagram
 * Open Facebook
 * Open WhatsApp
+* OpenBussiness WhatsApp
+* Open Gmail
+* Open Play Store
+* Open Truecaller
+* Open internshala
+* Open unstop
+* Open naukri
+* Open wps office
+* open Today's News
 
 ### AI Platforms
 
@@ -148,6 +145,14 @@ Jarvis-AI-Voice-Assistant/
 * Open Hotstar
 * Open Free Fire
 * Open BGMI
+* Open Call of Duty
+* open Train Booking
+* open Hotel Booking
+* open Flight Booking
+* open Snap Chat
+* open photo video editing
+* Open album
+* Open free web series and movies
 
 ### Shopping
 
@@ -155,6 +160,21 @@ Jarvis-AI-Voice-Assistant/
 * Open Flipkart
 * Open Myntra
 * Open Ajio
+* Blinkit
+* Big Basket
+
+### Food Delivery
+
+* Open swiggy
+* Open zomato
+* Open domino's pizza
+* Open pizza hut
+
+### Payments
+
+* Open phone pay
+* Open Gpay
+* Open paytm
 
 ---
 
@@ -205,7 +225,7 @@ git clone https://github.com/your-username/Rohan-AI-Voice-Assistant.git
 
 Rohan Bhowmik
 
-Passionate about Artificial Intelligence, Machine Learning, Data Science, and Full-Stack Development. Focused on building innovative real-world solutions that combine intelligent technologies with modern user experiences.
+Passionate about Artificial Intelligence, Machine Learning, Data Science, and Web Devlopment. Focused on building innovative real-world solutions that combine intelligent technologies with modern user experiences.
 
 ---
 
